@@ -10,6 +10,7 @@ Files
 [Final Project CPE 301.pdf](https://github.com/user-attachments/files/35931240/Final.Project.CPE.301.pdf)
 
 Code:
+```
 //Team Members: Gabriel Poechmann
 
 // GPIO
@@ -305,3 +306,4 @@ void printTemp(float t) {                   // prints like 27.3
   printNum(tenths % 10);
 }
 
+```
